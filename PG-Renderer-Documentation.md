@@ -25,9 +25,9 @@ The inputs for the function are
 
 * __input__: a hash of the input to the problem.  Basically the current `formFields` variable.
 
-* __envir__: a hash of any needed environmental flags.  See environmental flags page for more information.
+* __envir__: a hash of any needed environmental flags.  See [Environment variables wiki page](https://github.com/openwebwork/PG_interface_docs/wiki/PG-Renderer-Environmental-Variables) page for more information.
 
-* __flags__: a hash of additional flags needed for the problem. See the Processing Flags page for more information.
+* __flags__: a hash of additional flags needed for the problem. See the [Processing Flags](https://github.com/openwebwork/PG_interface_docs/wiki/PG-renderer-processing-flags) page for more information.
 
 
 The output of the function is a hash very similar to the current hash:
